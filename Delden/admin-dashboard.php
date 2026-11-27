@@ -273,7 +273,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:62px;display:flex;ali
 .welcome-text{font-family:'Poppins',sans-serif;font-size:1.45rem;font-weight:700}
 .welcome-sub{font-size:.82rem;color:#d8ead9;margin-top:4px}
 .welcome-banner{border-radius:6px;border-top:5px solid var(--yellow);box-shadow:0 4px 20px var(--shadow)}
-.welcome-time{background:rgba(255,255,255,.12);border-radius:10px;padding:8px 5px;font-size:.76rem;text-align:right;flex-shrink:0}
+.welcome-time{background:rgba(255,255,255,.12);border-radius:11px;padding:8px 5px;font-size:.76rem;text-align:right;flex-shrink:0}
 .panel-header{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:28px;gap:16px;flex-wrap:wrap;}
 .panel-title{font-family:'Poppins',sans-serif;font-size:1.4rem;font-weight:700;color:var(--green-dark);letter-spacing:2px;text-transform:uppercase;}
 .panel-sub{font-size:0.75rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:4px;}
